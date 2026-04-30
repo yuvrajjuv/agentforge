@@ -62,7 +62,7 @@ I want to start a YouTube channel
 ## 🚀 Getting Started
 
 ### 1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/agentforge.git
+git clone https://github.com/yuvrajjuv/agentforge.git
 
 ### 2️⃣ Navigate to project folder
 cd agentforge
